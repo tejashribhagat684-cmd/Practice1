@@ -1,0 +1,107 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login - LUMIÈRE Store</title>
+
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+
+</head>
+
+<body>
+
+     {% include 'layout/header.html' %}
+
+    <div class="login-container">
+
+        <div class="login-box">
+
+            <h1>LUMIÈRE</h1>
+
+            <p class="welcome">
+                Welcome Back
+            </p>
+
+            <p class="subtitle">
+                Login to your account
+            </p>
+
+
+            <form method="POST">
+
+                {% csrf_token %}
+
+
+                <label>Email Address</label>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Enter your email"
+                       required>
+
+
+                <label>Password</label>
+
+                <input type="password"
+                       name="password"
+                       placeholder="Enter your password"
+                       required>
+
+
+                <div class="login-options">
+
+                    <label>
+                        <input type="checkbox">
+                        Remember me
+                    </label>
+
+                    <a href="#">
+                        Forgot Password?
+                    </a>
+
+                </div>
+
+                <a href="http://127.0.0.1:8000/">
+                    <button type="submit">
+                        LOGIN
+                    </button>
+                </a>
+
+            </form>
+
+
+            <p class="signup-text">
+
+                Don't have an account?
+
+                <a href="http://127.0.0.1:8000/login">
+                    Sign Up
+                </a>
+
+            </p>
+
+
+            <a href="http://127.0.0.1:8000/shop"
+               class="back-shop">
+
+                ← Continue Shopping
+
+            </a>
+
+        </div>
+
+    </div>
+
+     {% include 'layout/footer.html' %}
+
+</body>
+
+</html>
+

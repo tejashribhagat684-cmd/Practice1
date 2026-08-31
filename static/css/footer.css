@@ -1,0 +1,399 @@
+/* =========================
+   FOOTER
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.site-footer {
+    width: 100%;
+    background-color: #2f2028;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+
+/* =========================
+   NEWSLETTER
+========================= */
+
+.newsletter {
+    width: 100%;
+    background-color: #3d2632;
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.newsletter-content {
+    max-width: 700px;
+    margin: auto;
+}
+
+.newsletter h2 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.newsletter p {
+    color: #dddddd;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+
+/* Newsletter Form */
+
+.newsletter-form {
+    max-width: 550px;
+    height: 45px;
+    margin: auto;
+
+    display: flex;
+
+    background-color: #ffffff;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.newsletter-form input {
+    flex: 1;
+
+    border: none;
+    outline: none;
+
+    padding: 0 15px;
+
+    font-size: 14px;
+}
+
+.newsletter-form button {
+    width: 130px;
+
+    border: none;
+
+    background-color: #b8860b;
+    color: #ffffff;
+
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: #8f6808;
+}
+
+
+/* =========================
+   MAIN FOOTER
+========================= */
+
+.footer-main {
+    width: 92%;
+    max-width: 1400px;
+
+    margin: auto;
+    padding: 55px 0;
+
+    display: grid;
+
+    grid-template-columns:
+        1.5fr
+        1fr
+        1fr
+        1.2fr
+        1.4fr;
+
+    gap: 40px;
+}
+
+
+/* =========================
+   FOOTER COLUMNS
+========================= */
+
+.footer-column h3 {
+    position: relative;
+
+    color: #d4af37;
+
+    font-size: 14px;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 25px;
+}
+
+.footer-column h3::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: -9px;
+
+    width: 35px;
+    height: 2px;
+
+    background-color: #b8860b;
+}
+
+
+/* =========================
+   BRAND
+========================= */
+
+.about h3 {
+    font-family: Georgia, serif;
+
+    font-size: 25px;
+    letter-spacing: 3px;
+
+    margin-bottom: 3px;
+}
+
+.about h3::after {
+    display: none;
+}
+
+.brand-name {
+    color: #aaaaaa;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+.about > p:not(.brand-name) {
+    color: #cccccc;
+
+    font-size: 13px;
+    line-height: 1.8;
+
+    max-width: 270px;
+}
+
+
+/* =========================
+   FOOTER LINKS
+========================= */
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column ul li {
+    margin-bottom: 13px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+
+    color: #cccccc;
+
+    font-size: 13px;
+
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    color: #d4af37;
+
+    padding-left: 5px;
+}
+
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.social-icons {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.social-icons a {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #777777;
+
+    border-radius: 50%;
+
+    text-decoration: none;
+
+    color: #ffffff;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #b8860b;
+    border-color: #b8860b;
+}
+
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact p {
+    color: #cccccc;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin-bottom: 12px;
+}
+
+.contact .timing {
+    margin-top: 18px;
+}
+
+.contact strong {
+    color: #d4af37;
+}
+
+
+/* =========================
+   BOTTOM FOOTER
+========================= */
+
+.footer-bottom {
+    width: 92%;
+    max-width: 1400px;
+
+    margin: auto;
+
+    padding: 20px 0;
+
+    border-top: 1px solid #54434b;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: #aaaaaa;
+
+    font-size: 11px;
+}
+
+.footer-policies {
+    display: flex;
+
+    gap: 20px;
+}
+
+.footer-policies a {
+    color: #aaaaaa;
+
+    text-decoration: none;
+
+    font-size: 11px;
+
+    transition: 0.3s;
+}
+
+.footer-policies a:hover {
+    color: #d4af37;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1000px) {
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .about {
+        grid-column: span 2;
+    }
+
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .newsletter {
+        padding: 35px 15px;
+    }
+
+    .newsletter h2 {
+        font-size: 23px;
+    }
+
+    .newsletter-form {
+        height: 42px;
+    }
+
+    .newsletter-form button {
+        width: 105px;
+        font-size: 10px;
+    }
+
+    .footer-main {
+        width: 88%;
+
+        grid-template-columns: 1fr;
+
+        padding: 40px 0;
+
+        gap: 35px;
+    }
+
+    .about {
+        grid-column: span 1;
+    }
+
+    .footer-bottom {
+        width: 88%;
+
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+    .footer-policies {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 12px;
+    }
+
+}
+

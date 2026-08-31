@@ -1,0 +1,352 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE JEWELLERY</title>
+    <link rel="stylesheet" href="{% static 'css/product.css' %}">
+</head>
+<body>
+    {% include 'layout/header.html' %}
+
+<main class="collections-page">
+
+    <section class="collection-banner">
+
+        <p>CURATED FOR YOU</p>
+
+        <h1>Our Collections</h1>
+
+        <span>Home / Collections</span>
+
+    </section>
+
+
+    <section class="collections">
+
+
+        <div class="collection-card">
+
+            <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=900&q=80"
+                 alt="Gold Collection">
+
+            <div class="collection-content">
+
+                <p>TIMELESS BEAUTY</p>
+
+                <h2>Gold Collection</h2>
+
+                <a href="shop">
+                    EXPLORE COLLECTION
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="collection-card">
+
+            <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=80"
+                 alt="Diamond Collection">
+
+            <div class="collection-content">
+
+                <p>PURE ELEGANCE</p>
+
+                <h2>Diamond Collection</h2>
+
+                <a href="shop">
+                    EXPLORE COLLECTION
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="collection-card">
+
+            <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=900&q=80"
+                 alt="Everyday Wear">
+
+            <div class="collection-content">
+
+                <p>EVERYDAY LUXURY</p>
+
+                <h2>Everyday Wear</h2>
+
+                <a href="shop">
+                    EXPLORE COLLECTION
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="collection-card">
+
+            <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=900&q=80"
+                 alt="Bridal Collection">
+
+            <div class="collection-content">
+
+                <p>FOR YOUR SPECIAL DAY</p>
+
+                <h2>Bridal Collection</h2>
+
+                <a href="shop">
+                    EXPLORE COLLECTION
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+
+<main class="shop-page">
+
+    <section class="page-banner">
+
+        <p>DISCOVER OUR COLLECTION</p>
+
+        <h1>Shop Jewellery</h1>
+
+        <span>Home / Shop</span>
+
+    </section>
+
+
+    <section class="shop-section">
+
+        <!-- Filter -->
+        <aside class="filter-sidebar">
+
+            <h3>FILTER BY</h3>
+
+            <div class="filter-group">
+
+                <h4>Category</h4>
+
+                <label><input type="checkbox"> Necklaces</label>
+                <label><input type="checkbox"> Earrings</label>
+                <label><input type="checkbox"> Rings</label>
+                <label><input type="checkbox"> Bracelets</label>
+                <label><input type="checkbox"> Bangles</label>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <h4>Material</h4>
+
+                <label><input type="checkbox"> Gold</label>
+                <label><input type="checkbox"> Silver</label>
+                <label><input type="checkbox"> Diamond</label>
+                <label><input type="checkbox"> Pearl</label>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <h4>Price</h4>
+
+                <label><input type="checkbox"> Under ₹2,000</label>
+                <label><input type="checkbox"> ₹2,000 - ₹5,000</label>
+                <label><input type="checkbox"> ₹5,000 - ₹10,000</label>
+                <label><input type="checkbox"> Above ₹10,000</label>
+
+            </div>
+
+        </aside>
+
+
+        <!-- Products -->
+        <div class="products-area">
+
+            <div class="shop-top">
+
+                <p>Showing 1–8 of 24 products</p>
+
+                <select>
+                    <option>Sort By: Featured</option>
+                    <option>Price: Low to High</option>
+                    <option>Price: High to Low</option>
+                    <option>Newest</option>
+                </select>
+
+            </div>
+
+
+            <div class="shop-products">
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <span>NEW</span>
+
+                        <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=700&q=80"
+                             alt="Golden Pearl Necklace">
+
+                    </div>
+
+                    <h3>Golden Pearl Necklace</h3>
+                    <p>₹4,999</p>
+
+                   <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                   </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80"
+                             alt="Diamond Ring">
+
+                    </div>
+
+                    <h3>Diamond Solitaire Ring</h3>
+                    <p>₹7,499</p>
+
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"
+                             alt="Rose Gold Earrings">
+
+                    </div>
+
+                    <h3>Rose Gold Earrings</h3>
+                    <p>₹3,999</p>
+
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"
+                             alt="Gold Bracelet">
+
+                    </div>
+
+                    <h3>Classic Gold Bracelet</h3>
+                    <p>₹5,999</p>
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"
+                             alt="Gold Necklace">
+
+                    </div>
+
+                    <h3>Elegant Gold Necklace</h3>
+                    <p>₹8,499</p>
+
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=700&q=80"
+                             alt="Gold Ring">
+
+                    </div>
+
+                    <h3>Classic Gold Ring</h3>
+                    <p>₹2,499</p>
+
+                   <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=700&q=80"
+                             alt="Pendant">
+
+                    </div>
+
+                    <h3>Luxury Pendant</h3>
+                    <p>₹6,499</p>
+
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+
+                </div>
+
+
+                <div class="shop-product">
+
+                    <div class="shop-product-img">
+
+                        <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=700&q=80"
+                             alt="Diamond Bracelet">
+
+                    </div>
+
+                    <h3>Diamond Bracelet</h3>
+                    <p>₹9,999</p>
+
+                    <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+{% include 'layout/footer.html' %}
+</body>
+</html>

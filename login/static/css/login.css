@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+
+    background: #faf8f6;
+}
+
+
+/* MAIN */
+
+.login-container {
+    min-height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+
+/* LOGIN BOX */
+
+.login-box {
+    width: 420px;
+
+    background: white;
+
+    padding: 45px;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+
+    text-align: center;
+}
+
+
+.login-box h1 {
+    font-family: Georgia, serif;
+
+    color: #b8860b;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 25px;
+}
+
+
+.welcome {
+    font-family: Georgia, serif;
+
+    font-size: 28px;
+
+    color: #3d2632;
+}
+
+
+.subtitle {
+    color: #777;
+
+    font-size: 13px;
+
+    margin: 8px 0 30px;
+}
+
+
+/* FORM */
+
+form {
+    text-align: left;
+}
+
+
+form label {
+    display: block;
+
+    font-size: 13px;
+
+    margin-bottom: 7px;
+
+    color: #444;
+}
+
+
+form input[type="email"],
+form input[type="password"] {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid #ddd;
+
+    outline: none;
+}
+
+
+form input:focus {
+    border-color: #b8860b;
+}
+
+
+/* OPTIONS */
+
+.login-options {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    font-size: 11px;
+
+    margin-bottom: 25px;
+}
+
+
+.login-options label {
+    display: flex;
+
+    gap: 5px;
+
+    margin: 0;
+}
+
+
+.login-options a {
+    color: #b8860b;
+
+    text-decoration: none;
+}
+
+
+/* LOGIN BUTTON */
+
+form button {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    background: #3d2632;
+
+    color: white;
+
+    cursor: pointer;
+
+    letter-spacing: 2px;
+}
+
+
+form button:hover {
+    background: #b8860b;
+}
+
+
+/* SIGN UP */
+
+.signup-text {
+    margin-top: 25px;
+
+    font-size: 13px;
+
+    color: #777;
+}
+
+
+.signup-text a {
+    color: #b8860b;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+
+/* BACK */
+
+.back-shop {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    color: #3d2632;
+
+    text-decoration: none;
+
+    font-size: 12px;
+}
+

@@ -1,0 +1,229 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE JEWELLERY</title>
+    <link rel="stylesheet" href= "{% static 'css/home.css' %}">
+</head>
+<body>
+    {% include 'layout/header.html' %}
+
+<main class="home-page">
+
+    <!-- Hero Section -->
+    <section class="hero"
+        style="background-image: linear-gradient(90deg, rgba(47,32,40,0.85), rgba(47,32,40,0.25)),
+        url('https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=1600&q=80');">
+
+        <div class="hero-content">
+            <p class="hero-small">TIMELESS ELEGANCE</p>
+
+            <h1>Jewellery That<br>Speaks Your Story</h1>
+
+            <p>
+                Discover beautifully crafted jewellery designed
+                to celebrate your most precious moments.
+            </p>
+
+            <a href="http://127.0.0.1:8000/shop" class="hero-btn">
+                SHOP COLLECTION
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="categories">
+
+        <div class="section-title">
+            <p>EXPLORE</p>
+            <h2>Our Collections</h2>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=700&q=80"
+                     alt="Necklaces">
+                <h3>Necklaces</h3>
+                <a href="http://127.0.0.1:8000/shop">Shop Now →</a>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"
+                     alt="Earrings">
+                <h3>Earrings</h3>
+                <a href="http://127.0.0.1:8000/shop">Shop Now →</a>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80"
+                     alt="Rings">
+                <h3>Rings</h3>
+                <a href="http://127.0.0.1:8000/shop">Shop Now →</a>
+            </div>
+
+            <div class="category-card">
+                <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"
+                     alt="Bracelets">
+                <h3>Bracelets</h3>
+                <a href="http://127.0.0.1:8000/shop">Shop Now →</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Featured Products -->
+    <section class="featured">
+
+        <div class="section-title">
+            <p>OUR FAVOURITES</p>
+            <h2>Featured Jewellery</h2>
+        </div>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    <span>NEW</span>
+
+                    <img src="https://images.unsplash.com/photo-1599643477877-530eb83abc8e?auto=format&fit=crop&w=700&q=80"
+                         alt="Golden Pearl Necklace">
+                </div>
+
+                <h3>Golden Pearl Necklace</h3>
+                <p>₹4,999</p>
+                <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                </a>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=700&q=80"
+                         alt="Diamond Ring">
+
+                </div>
+
+                <h3>Elegant Diamond Ring</h3>
+                <p>₹7,499</p>
+                <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                </a>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    <span>BESTSELLER</span>
+
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=700&q=80"
+                         alt="Rose Gold Earrings">
+
+                </div>
+
+                <h3>Rose Gold Earrings</h3>
+                <p>₹3,999</p>
+                <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                </a>
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+
+                    <img src="https://images.unsplash.com/photo-1573408301185-9146fe634ad0?auto=format&fit=crop&w=700&q=80"
+                         alt="Gold Bracelet">
+
+                </div>
+
+                <h3>Classic Gold Bracelet</h3>
+                <p>₹5,999</p>
+                 <a href="http://127.0.0.1:8000/addtocard">
+                       <button>Add to Cart</button>
+                </a>
+            </div>
+
+        </div>
+
+
+        <a href="http://127.0.0.1:8000/shop" class="view-btn">
+            VIEW ALL JEWELLERY
+        </a>
+
+    </section>
+
+
+    <!-- Offer -->
+    <section class="offer">
+
+        <div>
+            <p>EXCLUSIVE OFFER</p>
+
+            <h2>Celebrate Every Moment</h2>
+
+            <p>Get 15% OFF on your first order.</p>
+
+            <a href="http://127.0.0.1:8000/shop">SHOP NOW</a>
+        </div>
+
+    </section>
+
+
+    <!-- Why Us -->
+    <section class="why-us">
+
+        <div class="section-title">
+            <p>WHY LUMIÈRE</p>
+            <h2>Made With Love</h2>
+        </div>
+
+        <div class="why-grid">
+
+            <div>
+                <div class="why-icon">✦</div>
+                <h3>Premium Quality</h3>
+                <p>Carefully selected materials and superior craftsmanship.</p>
+            </div>
+
+            <div>
+                <div class="why-icon">◇</div>
+                <h3>Timeless Design</h3>
+                <p>Elegant designs created to remain beautiful for years.</p>
+            </div>
+
+            <div>
+                <div class="why-icon">♡</div>
+                <h3>Made For You</h3>
+                <p>Jewellery designed to make your special moments memorable.</p>
+            </div>
+
+            <div>
+                <div class="why-icon">✓</div>
+                <h3>Secure Shopping</h3>
+                <p>Safe payment and reliable delivery for every order.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+   
+    {% include 'layout/footer.html' %}
+</body>
+</html>

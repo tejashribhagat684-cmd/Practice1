@@ -1,0 +1,376 @@
+/* =========================
+   HEADER
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.site-header {
+    width: 100%;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar {
+    width: 100%;
+    background-color: #3d2632;
+    color: #ffffff;
+    text-align: center;
+    padding: 9px 10px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+.top-bar p {
+    margin: 0;
+}
+
+/* =========================
+   MAIN HEADER
+========================= */
+
+.header-main {
+    width: 92%;
+    margin: auto;
+    min-height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    min-width: 170px;
+    text-align: center;
+}
+
+.logo a {
+    display: block;
+    text-decoration: none;
+    color: #b8860b;
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    display: block;
+    margin-top: 3px;
+    color: #555555;
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+    width: 40%;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+
+    border: 1px solid #dddddd;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.search-box input {
+    width: 100%;
+    height: 100%;
+
+    border: none;
+    outline: none;
+
+    padding: 0 15px;
+    font-size: 14px;
+}
+
+.search-box button {
+    width: 50px;
+    height: 100%;
+
+    border: none;
+    background-color: #b8860b;
+    color: white;
+
+    cursor: pointer;
+    font-size: 17px;
+}
+
+.search-box button:hover {
+    background-color: #8f6808;
+}
+
+/* =========================
+   HEADER ICONS
+========================= */
+
+.header-icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+
+/* ACCOUNT */
+
+.account-container {
+    position: relative;
+    display: inline-block;
+}
+
+
+/* Account Button */
+
+.account-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    background: none;
+    border: none;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 14px;
+}
+
+.account-icon {
+    font-size: 20px;
+}
+
+
+/* Dropdown */
+
+.account-menu {
+    position: absolute;
+
+    top: 40px;
+    right: 0;
+
+    width: 150px;
+
+    background: white;
+
+    border: 1px solid #eee;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+
+    display: none;
+
+    z-index: 1000;
+}
+
+
+/* Show Dropdown */
+
+.account-menu.show {
+    display: block;
+}
+
+
+/* Dropdown Links */
+
+.account-menu a {
+    display: block;
+
+    padding: 13px 18px;
+
+    color: #3d2632;
+
+    text-decoration: none;
+
+    font-size: 14px;
+}
+
+
+.account-menu a:hover {
+    background: #f7f3f0;
+
+    color: #b8860b;
+}
+
+
+
+.header-link {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-decoration: none;
+    color: #333333;
+
+    font-size: 22px;
+}
+
+.header-link span {
+    margin-top: 4px;
+    font-size: 11px;
+}
+
+.header-link:hover {
+    color: #b8860b;
+}
+
+/* Cart Number */
+
+.cart b {
+    position: absolute;
+
+    top: -7px;
+    right: -9px;
+
+    width: 17px;
+    height: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: #b8860b;
+    color: white;
+
+    font-size: 10px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar {
+    width: 100%;
+    border-top: 1px solid #f1f1f1;
+}
+
+.navbar ul {
+    list-style: none;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 38px;
+
+    padding: 15px 10px;
+}
+
+.navbar a {
+    position: relative;
+
+    text-decoration: none;
+    color: #333333;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.navbar a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+
+    width: 0;
+    height: 2px;
+
+    background-color: #b8860b;
+
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #b8860b;
+}
+
+.navbar a:hover::after {
+    width: 100%;
+}
+
+/* Sale */
+
+.navbar .sale {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+.navbar .sale::after {
+    background-color: #c0392b;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+
+    .header-main {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 20px 0;
+    }
+
+    .search-box {
+        width: 60%;
+        order: 3;
+    }
+
+    .header-icons {
+        gap: 15px;
+    }
+
+    .navbar ul {
+        gap: 18px;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .logo {
+        width: 100%;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .header-icons {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .top-bar {
+        font-size: 11px;
+    }
+}
